@@ -4,6 +4,7 @@ IOTA
 - Fix: MQTT binding scheduled a reconnection after being stopped (#928)
 - Fix: health check state from a previous activation was reported until the first new check finished (#928)
 - Upgrade body-parser from 1.20.3 to 1.20.9 due to CVE-2026-12590, CWE-248
+- Fix: add authentication check to the NGSI-LD notification endpoint in contextServer-NGSI-LD.js (CWE-287)
 - Remove: IoT Agent Manager support (the agent no longer registers itself in iotagent-manager; `iotManager` config section and `IOTA_IOTAM_*` env vars are ignored)
 - Remove: INVALID_RESOURCE error on group provisioning (it was only raised when `iotManager` was configured)
 
